@@ -1,0 +1,19 @@
+active_provider: gemini3
+providers:
+  gemini3:
+    api_key: XXXXXXXXXXXXXXX
+    base_url: https://generativelanguage.googleapis.com
+    model: gemini-3-pro-preview
+    type: google_gemini
+  qwen3-max-preview:
+    api_key: sk-XXXXXXXXXXXXXXX
+    base_url: https://dashscope.aliyuncs.com/compatible-mode/v1
+    endpoint_type: /v1/chat/completions
+    model: qwen3-max-preview
+    type: openai_compatible
+  阿里deepseek-V3.2:
+    api_key: sk-6XXXXXXXXXXXXXXXXXXXXXXXXXXX
+    base_url: https://dashscope.aliyuncs.com/compatible-mode/v1
+    endpoint_type: /v1/chat/completions
+    model: deepseek-v3.2-exp
+    type: openai_compatible

@@ -1,0 +1,25 @@
+active_provider: gemini-3
+providers:
+  gemini-3:
+    api_key: AXXXXXXXXXXXXXXXXXXXXXXXXXXX
+    base_url: https://generativelanguage.googleapis.com
+    high_concurrency: false
+    model: gemini-3-pro-image-preview
+    short_prompt: false
+    type: google_genai
+  qwen-image-plus:
+    api_key: sk-XXXXXXXXXXXXXXX
+    base_url: https://dashscope.aliyuncs.com/compatible-mode/v1
+    endpoint_type: /v1/images/generations
+    high_concurrency: false
+    model: qwen-image-plus
+    short_prompt: false
+    type: image_api
+  通义千问3-Omni-Flash:
+    api_key: sk-XXXXXXXXXXXXXXX
+    base_url: https://dashscope.aliyuncs.com/compatible-mode/v1
+    endpoint_type: /v1/images/generations
+    high_concurrency: false
+    model: qwen3-omni-flash
+    short_prompt: false
+    type: image_api

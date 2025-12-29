@@ -1,0 +1,41 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- 背景圆形 -->
+  <circle cx="100" cy="100" r="90" fill="#dc2626" opacity="0.1"/>
+  
+  <!-- 书籍主体 -->
+  <g transform="translate(100, 100)">
+    <!-- 书籍封面 -->
+    <rect x="-40" y="-30" width="80" height="100" rx="4" fill="#dc2626" stroke="#b91c1c" stroke-width="2"/>
+    
+    <!-- 书籍内页 -->
+    <rect x="-35" y="-25" width="70" height="90" rx="2" fill="#fefefe" stroke="#e5e7eb" stroke-width="1"/>
+    
+    <!-- 书脊 -->
+    <rect x="-40" y="-30" width="8" height="100" rx="2" fill="#b91c1c"/>
+    
+    <!-- 书页线条 -->
+    <g stroke="#d1d5db" stroke-width="1" opacity="0.6">
+      <line x1="-25" y1="-15" x2="25" y2="-15"/>
+      <line x1="-25" y1="-5" x2="25" y2="-5"/>
+      <line x1="-25" y1="5" x2="25" y2="5"/>
+      <line x1="-25" y1="15" x2="25" y2="15"/>
+      <line x1="-25" y1="25" x2="25" y2="25"/>
+      <line x1="-25" y1="35" x2="25" y2="35"/>
+      <line x1="-25" y1="45" x2="25" y2="45"/>
+      <line x1="-25" y1="55" x2="25" y2="55"/>
+    </g>
+    
+    <!-- 红色墨水滴（装饰元素） -->
+    <circle cx="15" cy="-10" r="3" fill="#dc2626" opacity="0.8"/>
+    <circle cx="18" cy="-8" r="1.5" fill="#dc2626" opacity="0.6"/>
+    <circle cx="16" cy="-6" r="1" fill="#dc2626" opacity="0.4"/>
+    
+    <!-- 中文"书"字印章 -->
+    <rect x="-15" y="65" width="30" height="20" rx="2" fill="#b91c1c" stroke="#991b1b" stroke-width="1"/>
+    <text x="0" y="78" text-anchor="middle" font-family="serif" font-size="14" font-weight="bold" fill="white">书</text>
+  </g>
+  
+  <!-- 外圈装饰 -->
+  <circle cx="100" cy="100" r="90" fill="none" stroke="#dc2626" stroke-width="3" opacity="0.3"/>
+  <circle cx="100" cy="100" r="85" fill="none" stroke="#dc2626" stroke-width="1" opacity="0.2"/>
+</svg>
